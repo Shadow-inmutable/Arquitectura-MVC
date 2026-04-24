@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Inicio</title>
+    <style>
+        :root {
+            --dark: #0a0813;
+            --purple: #5e2a8c;
+            --fuchsia: #ce2cff;
+            --white: #f6f4ff;
+            --surface: rgba(255, 255, 255, 0.06);
+            --border: rgba(255, 255, 255, 0.12);
+            --muted: #c5c0e5;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            min-height: 100vh;
+            font-family: Inter, 'Segoe UI', sans-serif;
+            color: var(--white);
+            background: radial-gradient(circle at top left, rgba(206, 44, 255, 0.2), transparent 25%),
+                        radial-gradient(circle at bottom right, rgba(94, 42, 140, 0.28), transparent 28%),
+                        linear-gradient(135deg, #0a0813 0%, #141427 48%, #1d113a 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 24px;
+        }
+
+        .hero {
+            width: min(100%, 860px);
+            border: 1px solid var(--border);
+            border-radius: 32px;
+            background: rgba(10, 8, 19, 0.92);
+            box-shadow: 0 28px 70px rgba(0, 0, 0, 0.32);
+            overflow: hidden;
+        }
+
+        .hero-content {
+            padding: 44px;
+        }
+
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--muted);
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+            font-size: 0.8rem;
+            margin-bottom: 18px;
+        }
+
+        .eyebrow::before {
+            content: '';
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--fuchsia), var(--purple));
+            display: inline-block;
+        }
+
+        h1 {
+            font-size: clamp(2.6rem, 4vw, 4rem);
+            line-height: 1.05;
+            margin-bottom: 18px;
+        }
+
+        p {
+            color: #cfc9f5;
+            line-height: 1.8;
+            max-width: 680px;
+            margin-bottom: 32px;
+            font-size: 1rem;
+        }
+
+        .button-group {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 52px;
+            padding: 0 24px;
+            border-radius: 999px;
+            border: 1px solid transparent;
+            font-size: 1rem;
+            font-weight: 700;
+            text-decoration: none;
+            transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+        }
+
+        .button-primary {
+            color: var(--white);
+            background: linear-gradient(135deg, var(--fuchsia), var(--purple));
+            box-shadow: 0 18px 40px rgba(206, 44, 255, 0.22);
+        }
+
+        .button-secondary {
+            color: var(--white);
+            background: rgba(255, 255, 255, 0.06);
+            border-color: rgba(255, 255, 255, 0.14);
+        }
+
+        .button:hover {
+            transform: translateY(-2px);
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 18px;
+            margin-top: 36px;
+        }
+
+        .stat {
+            padding: 24px;
+            border-radius: 24px;
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .stat strong {
+            display: block;
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+            color: var(--white);
+        }
+
+        .stat span {
+            color: #bdb7e3;
+            line-height: 1.6;
+        }
+
+        .footer {
+            padding: 24px 44px;
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            font-size: 0.95rem;
+            color: #b6b0df;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <div class="hero-content">
+            <div class="eyebrow">Interfaz moderna</div>
+            <h1>Bienvenido a tu panel de gestión de usuarios y Productos</h1>
+            <p>Accede a la lista de usuarios y administra registros de manera profesional, usando este software MVC con arquitectura MVC>
+            <div class="button-group">
+                <a href="/usuarios" class="button button-primary">Ver usuarios</a>
+                <a href="/api/v1/usuarios" class="button button-secondary">Ver API JSON</a>
+            </div>
+            <div class="stats">
+                <div class="stat">
+                    <strong>Rutas claras</strong>
+                    <span>La página de usuarios y la API REST están listas para uso inmediato.</span>
+                </div>
+                <div class="stat">
+                    <strong>Administración sencilla</strong>
+                    <span>Interfaz intuitiva para gestionar usuarios y productos de manera eficiente.</span>
+                </div>
+            </div>
+        </div>
+        <div class="footer">Software MVC de usuarios | Diseño mejorado</div>
+    </div>
+</body>
+</html>
